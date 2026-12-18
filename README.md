@@ -20,7 +20,7 @@ This portfolio demonstrates my development of programming skills in Python and S
 
 ## Live Application
 
-Streamlit Community Cloud deployment pending.
+https://cis211-learningportfolio-bdh.streamlit.app/
 
 ## Project Files
 
